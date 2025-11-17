@@ -1,0 +1,17 @@
+Virtual Machine Reverse Engineering Challenge
+
+You have been given a custom virtual machine implementation and a program binary. The VM has its own instruction set and the program.bin contains bytecode that runs on this VM.
+
+Your task: 
+1. Understand the VM's instruction set by analyzing vm.c
+2. Reverse engineer the program.bin bytecode
+3. Extract the flag that the program prints
+
+Files provided:
+- vm: The VM executable
+- vm.c: The VM source code  
+- program.bin: The bytecode program to analyze
+
+This is a hard challenge - good luck!
+
+

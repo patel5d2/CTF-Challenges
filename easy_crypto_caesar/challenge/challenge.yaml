@@ -1,0 +1,16 @@
+version: 1
+challenges:
+  easy_crypto_caesar:
+    author: Dharmin Patel
+    brief: A basic Caesar cipher challenge. Can you decode the message to find the flag?
+    value: 100
+    message: file:message.txt
+    flag: file:flag.txt
+    player_files:
+      - message.txt
+    difficulty: easy
+    topics:
+      - crypto
+      - caesar
+
+

@@ -1,0 +1,32 @@
+🔐 SQL Injection Challenge
+
+Welcome to the Secure Portal! This is a company employee login system that appears to have some security issues.
+
+**Your Mission:**
+Find the SQL injection vulnerability in the login system and extract the flag from the database.
+
+**What you need to do:**
+1. Analyze the login form for SQL injection vulnerabilities
+2. Bypass the authentication system
+3. Extract the flag from the database
+4. The flag is stored as a password for a special user account
+
+**Hints:**
+- Try common SQL injection payloads in the username field
+- The application might reveal database errors
+- Look for ways to bypass authentication
+- The search functionality might also be vulnerable
+
+**Available Features:**
+- Login system with username/password
+- Dashboard after successful login
+- Search functionality for blog posts
+- User role management
+
+**Good luck, and remember:**
+- Always use parameterized queries in real applications!
+- This challenge demonstrates why input validation is crucial
+- SQL injection is one of the most common web vulnerabilities
+
+The application is running at the provided URL. Start exploring!
+

@@ -1,0 +1,16 @@
+version: 1
+challenges:
+  medium_web_sqli:
+    author: Dharmin Patel
+    brief: A SQL injection challenge. Find the vulnerability in the login form to extract the flag.
+    value: 200
+    message: file:message.txt
+    flag: file:flag.txt
+    dockerfile: file:Dockerfile
+    connection_hint: "http://{{event.address}}:8080"
+    difficulty: medium
+    topics:
+      - web
+      - sqli
+      - sql
+

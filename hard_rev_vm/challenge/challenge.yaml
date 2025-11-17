@@ -1,0 +1,19 @@
+version: 1
+challenges:
+  hard_rev_vm:
+    author: Dharmin Patel
+    brief: Reverse engineer a custom virtual machine to understand its instruction set and extract the flag.
+    value: 300
+    message: file:message.txt
+    flag: file:flag.txt
+    player_files:
+      - vm
+      - vm.c
+      - program.bin
+    difficulty: hard
+    topics:
+      - reverse
+      - vm
+      - binary
+
+

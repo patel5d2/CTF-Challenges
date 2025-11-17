@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/dharminpatel/CTF/hard_rev_vm/challenge/vm'
+relocations:     []
+...

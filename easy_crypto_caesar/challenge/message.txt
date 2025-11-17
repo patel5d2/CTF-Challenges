@@ -1,0 +1,5 @@
+Welcome to the CTF! The flag is flag{crypto_is_fun_too}. Good luck!
+
+Your task: Decode this Caesar cipher message to find the flag!
+
+Message: Jrypbzr gb gur PGS! Gur synt vf synt{pelcgb_vf_sha_gbb}. Tbbq yhpx!

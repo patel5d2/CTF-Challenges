@@ -1,0 +1,18 @@
+version: 1
+challenges:
+  easy_rev_30_min:
+    author: Dharmin Patel
+    brief: A simple reverse engineering challenge. Analyze the binary to find the correct password and get the flag.
+    value: 150
+    message: file:message.txt
+    flag: file:flag.txt
+    player_files:
+      - binary
+      - main.c
+    difficulty: easy
+    topics:
+      - reverse
+      - binary
+      - crypto
+
+

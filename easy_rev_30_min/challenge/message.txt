@@ -1,0 +1,11 @@
+Reverse Engineering Challenge
+
+You have been given a binary and its source code. The binary asks for a password and prints the flag if the correct password is entered.
+
+Your task: Analyze the source code to find the correct password and get the flag!
+
+Files provided:
+- binary: The executable
+- main.c: The source code
+
+
