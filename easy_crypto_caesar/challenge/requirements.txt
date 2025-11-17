@@ -1,0 +1,1 @@
+# This file is intentionally left empty as the only dependency, codecs, is a built-in Python module.
